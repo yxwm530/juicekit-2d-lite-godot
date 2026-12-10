@@ -1,0 +1,6 @@
+# Exclude repository-only preview/docs from AssetLib ZIP install
+/.* export-ignore
+/media export-ignore
+/icon.png export-ignore
+/README.md export-ignore
+/ASSETLIB_SUBMISSION_GUIDE.md export-ignore
